@@ -1,7 +1,7 @@
 
 
 :root {
-    /* basisfarver og genanvendelige design */
+    /* DESIGN SYSTEM */
 
     /* farver */
     --color-purewhite: #ffffff;
@@ -13,20 +13,63 @@
     --color-moonlightwhite: #FFF9F9;
     --color-yellow: #FFFEDF;
 
+    /* margin størrelser */
+    --spacing-small: 26px;
+    --spacing-medium: 52px;
+    --spacing-large: 156px;
+
     /* typography */
     --font-heading: "Futura", sans-serif;
     --font-body: "Vazirmatn", sans-serif;
+
+    /* button styling */
+    --button-color: var(--color-black);
+    --button-hover-color: var(--color-purewhite);
+    --button-radius: 100px;
+    --button-border: 2.5px solid var(--color-black);
+    --button-padding: 14px 32px;
 }
+
+/* faste regler for knapper */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    padding: var(--button-padding);
+    border: var(--button-border);
+    border-radius: var(--button-radius);
+
+    background-color: transparent;
+    color: var(--button-color);
+
+    font-family: var(--font-heading);
+    font-size: 24px;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: var(--button-color);
+    color: var(--button-hover-color);
+}
+
+
+
 
 
 
 body {
     /* Generel styling af siden */
-    font-family:Arial, Helvetica, sans-serif;
-    background-color: var(--backgroundcolor);
+    background-color: var(--color-backgroundwhite);
     margin: 0;
 
 }
+
 
 .top-bar {
     /* top promo-bar */
@@ -35,19 +78,19 @@ body {
     background-color: var(--color-black);
     color: var(--color-purewhite);
     text-align: center;
-    padding: 8px 20px;
-    font-size: 11px;
+    padding: 14px var(--spacing-small);
+    font-size: 12px;
     letter-spacing: 0.5px;
 }
 
 .top-bar-text, .top-bar-sprog {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 16px;
 }
 
 .top-bar-text p, .top-bar-sprog p {
-    font-family: vazirmatn, sans-serif;
+    font-family: var(--font-body);
     font-weight: lighter;
 }
 
@@ -69,7 +112,7 @@ body {
     align-items: center;
     height: 20px;
     width: auto;
-    font-family: vazirmatn, sans-serif;
+    font-family: var(--);
     font-weight: lighter;
 }
 
@@ -78,6 +121,11 @@ body {
     height: 20px;
     width: auto;
 }
+
+
+
+
+
 
 button {
     /* Fælles styling til knapper */
