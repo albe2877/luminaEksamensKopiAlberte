@@ -1,20 +1,21 @@
 
 
 :root {
-    /* Basisfarver og genanvendelige design */
-    --backgroundcolor: #fcfdfc;
-    --textcolor: black;
-    --textcolor2: white;
-    --textcolorGradient: rgba(255, 255, 255, 0.55);
-    --textcolorGradient2: rgba(0, 0, 0, 0.50);
-    --produktfarve1: #CEC5D3;
-    --produktfarve2: #D9A8B2;
-    --produktfarve3: #C3BF7D;
-    --produktfarve4: #C1D4D9;
-    --produktfarve5: #EDF1F6;
-    --border-radius: black;
-    --Cta: #FFFEDF;
-    --heroProduct: #f3f3CD
+    /* basisfarver og genanvendelige design */
+
+    /* farver */
+    --color-purewhite: #ffffff;
+    --color-backgroundwhite: #f2f2f2;
+    --color-black: #010003;
+    --color-sagegreen: #AEBE8F;
+    --color-dustyrose: #D99DAF;
+    --color-lavendermist: #D1C3E4;
+    --color-moonlightwhite: #FFF9F9;
+    --color-yellow: #FFFEDF;
+
+    /* typography */
+    --font-heading: "Futura", sans-serif;
+    --font-body: "Vazirmatn", sans-serif;
 }
 
 
@@ -28,11 +29,11 @@ body {
 }
 
 .top-bar {
-    /* Top promo-bar */
+    /* top promo-bar */
     display: flex;
     justify-content: space-between;
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--color-black);
+    color: var(--color-purewhite);
     text-align: center;
     padding: 8px 20px;
     font-size: 11px;
