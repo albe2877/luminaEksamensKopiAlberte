@@ -35,7 +35,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
+    gap: 24px;
 
     padding: var(--button-padding);
     border: var(--button-border);
@@ -57,10 +57,6 @@
     background-color: var(--button-color);
     color: var(--button-hover-color);
 }
-
-
-
-
 
 
 body {
@@ -112,7 +108,7 @@ body {
     align-items: center;
     height: 20px;
     width: auto;
-    font-family: var(--);
+    font-family: var(--font-body);
     font-weight: lighter;
 }
 
@@ -123,23 +119,8 @@ body {
 }
 
 
-
-
-
-
-button {
-    /* Fælles styling til knapper */
-    border: none;
-    background-color: transparent;
-    color: var(--textcolor);
-    border-radius: 180px;
-    cursor: pointer;
-    text-decoration: none;
-    font-family: futura, sans-serif;
-}
-
 .topmenu {
-    /* Hovednavigation, der ligger oven på hero-billedet */
+    /* hovednavigation, der ligger oven på hero-billedet */
     position: absolute;
     top: 50px;
     left: 30px;
